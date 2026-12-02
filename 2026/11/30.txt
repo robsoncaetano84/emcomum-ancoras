@@ -1,0 +1,4 @@
+EmComum: âncora diária do histórico
+dia: 2026-11-30 (até a meia-noite, horário de Brasília)
+formato: v1
+raiz: c0b524fb5da2d09202e1c051f619618e4e8d300e6e2c4737b79a77908c31ab63
